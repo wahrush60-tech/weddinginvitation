@@ -140,8 +140,8 @@ const WEDDING_CONFIG = {
      After deploying, replace site.url with your live address so
      the WhatsApp share and copy-link buttons send the real URL. */
   site: {
-    url: "https://wedding-invitation-flrf.netlify.app",
-    shareText: "You are cordially invited to the wedding of Rimjhim & Yesh Vardhan — 27 April 2027, Deoria, Uttar Pradesh",
+    url: "https://weddinginvitation-8sbq.vercel.app/",
+    shareText: "✨ Mr. Ramhosil Singh की ओर से आपको 27 अप्रैल 2027 को अपनी पुत्री के मंगल विवाह का सादर आमंत्रण है—आपकी गरिमामयी उपस्थिति एवं शुभाशीष हमारे लिए हर्ष और सौभाग्य का विषय होगा। 🙏💐 You are cordially invited to the wedding of Rimjhim & Yesh Vardhan — 27 April 2027, Deoria, Uttar Pradesh",
   },
 
   /* ---------- Media paths ----------
