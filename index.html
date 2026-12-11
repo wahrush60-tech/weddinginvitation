@@ -21,7 +21,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Noto+Serif+Devanagari:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <link rel="preload" as="image" href="assets/images/bride-rimjhim-portrait.jpg">
   <link rel="preload" as="image" href="assets/images/groom-yesh-vardhan-portrait.jpg">
@@ -178,9 +178,61 @@
   <!-- ======================= INVITATION MESSAGE ======================= -->
   <section id="invitation-message" class="section pattern-jaali" aria-label="Invitation message">
     <div class="invite-card reveal">
-      <p class="section-eyebrow">A Heartfelt Invitation</p>
-      <p class="invitation-text" data-invite-line1></p>
-      <p class="invitation-text" data-invite-line2></p>
+      <p class="section-eyebrow">Wedding Invitation</p>
+
+      <article class="invitation-version invitation-hindi" lang="hi" aria-label="हिंदी विवाह निमंत्रण">
+        <p class="invitation-language">शुभ विवाह निमंत्रण</p>
+        <p class="invitation-invocation">॥ श्री गणेशाय नमः ॥</p>
+        <p class="invitation-intro">परिवार के बड़े-बुजुर्गों के स्नेह एवं आशीर्वाद सहित</p>
+
+        <div class="invitation-elders">
+          <div class="invitation-elder">
+            <p class="invitation-elder-name">श्री मुखलाल सिंह</p>
+            <p class="invitation-elder-role">Grandfather | दादाजी</p>
+          </div>
+          <div class="invitation-elder">
+            <p class="invitation-elder-name">श्री रामहोशिल सिंह</p>
+            <p class="invitation-elder-role">Father | पिताजी</p>
+          </div>
+        </div>
+
+        <p class="invitation-intro">आपको अपनी सुपुत्री</p>
+        <p class="invitation-couple-name">रिमझिम</p>
+        <p class="invitation-conjunction">एवं</p>
+        <p class="invitation-couple-name">यश वर्धन</p>
+        <p class="invitation-intro invitation-request">के शुभ विवाह के पावन अवसर पर सपरिवार सादर आमंत्रित करते हैं।</p>
+
+        <p class="invitation-date">27 अप्रैल 2027</p>
+        <p class="invitation-location">देवरिया, उत्तर प्रदेश</p>
+        <p class="invitation-closing">आपकी गरिमामयी उपस्थिति एवं शुभाशीष हमारे लिए हर्ष और सौभाग्य का विषय होगा।</p>
+        <p class="invitation-signature">सस्नेह आमंत्रण — सिंह परिवार</p>
+      </article>
+
+      <div class="invitation-ornament" aria-hidden="true"><span></span>❖<span></span></div>
+
+      <article class="invitation-version invitation-english" lang="en" aria-label="English wedding invitation">
+        <p class="invitation-language">The Wedding Invitation</p>
+        <p class="invitation-intro invitation-english-intro">With the love and blessings of our family elders,</p>
+
+        <div class="invitation-elders">
+          <div class="invitation-elder">
+            <p class="invitation-elder-name">Mr. Mukhlal Singh</p>
+            <p class="invitation-elder-role">Grandfather</p>
+          </div>
+          <div class="invitation-elder">
+            <p class="invitation-elder-name">Mr. Ramhoshil Singh</p>
+            <p class="invitation-elder-role">Father</p>
+          </div>
+        </div>
+
+        <p class="invitation-intro">cordially invite you to celebrate the wedding of</p>
+        <p class="invitation-couple-name">RIMJHIM <span>&amp;</span> YESH VARDHAN</p>
+
+        <p class="invitation-date">27 April 2027</p>
+        <p class="invitation-location">Deoria, Uttar Pradesh, India</p>
+        <p class="invitation-closing">Your gracious presence and blessings will make this occasion even more special.</p>
+        <p class="invitation-signature"><span>With Warm Regards,</span><span>The Singh Family</span></p>
+      </article>
     </div>
   </section>
 
@@ -279,7 +331,14 @@
 
       <div class="family-photos bride-photos">
         <figure class="family-photo">
-          <div class="family-frame" id="bride-parents-photo"></div>
+          <div class="family-frame grandfather-frame" id="bride-grandfather-photo"></div>
+          <figcaption>
+            <span class="family-caption" data-grandfather-caption>Mukhlal Singh</span>
+            <span class="family-caption-sub" data-grandfather-role>Grandfather of the Bride</span>
+          </figcaption>
+        </figure>
+        <figure class="family-photo">
+          <div class="family-frame parents-frame" id="bride-parents-photo"></div>
           <figcaption>
             <span class="family-caption" data-parents-caption>Ramhoshil Singh &amp; Maya Devi</span>
             <span class="family-caption-sub" data-parents-role>Father &amp; Mother of the Bride</span>
