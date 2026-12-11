@@ -157,17 +157,208 @@
   padding: 0 14px;
 }
 
-.invitation-text {
-  font-family: var(--font-serif);
-  font-size: clamp(17px, 2.6vw, 22px);
-  max-width: 660px;
-  margin: 0 auto 16px;
+.invite-card > .section-eyebrow {
+  margin-bottom: 24px;
+  color: var(--gold-soft);
+}
+
+.invitation-version {
+  position: relative;
+  padding: clamp(26px, 4.5vw, 42px) clamp(18px, 4vw, 38px);
+  border: 1px solid var(--gold-faint);
+  border-radius: 7px;
+  background: linear-gradient(145deg, rgba(255, 248, 233, .065), rgba(212, 175, 102, .025));
+  box-shadow: inset 0 0 36px rgba(212, 175, 102, .035);
+}
+.invitation-version::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 1px solid rgba(212, 175, 102, .13);
+  border-radius: 4px;
+  pointer-events: none;
+}
+.invitation-hindi {
+  font-family: 'Noto Serif Devanagari', 'Nirmala UI', serif;
+}
+.invitation-language {
+  color: var(--gold);
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+.invitation-hindi .invitation-language {
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+}
+.invitation-invocation {
+  margin: 9px 0 13px;
+  color: var(--gold-soft);
+  font-size: clamp(20px, 3vw, 25px);
+  font-weight: 600;
+  line-height: 1.7;
+}
+.invitation-intro {
+  max-width: 580px;
+  margin: 0 auto;
   color: var(--ivory);
+  font-family: var(--font-serif);
+  font-size: clamp(18px, 2.5vw, 21px);
+  line-height: 1.7;
+}
+.invitation-hindi .invitation-intro {
+  font-family: inherit;
+  font-size: clamp(16px, 2.3vw, 18px);
   line-height: 1.9;
 }
-.invitation-text:last-child {
-  font-style: italic;
+.invitation-english-intro { margin-bottom: 2px; }
+.invitation-elders {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 580px;
+  margin: 21px auto;
+}
+.invitation-elder { padding: 0 14px; }
+.invitation-elder + .invitation-elder { border-left: 1px solid var(--gold-faint); }
+.invitation-elder-name {
   color: var(--gold-soft);
+  font-family: var(--font-display);
+  font-size: clamp(15px, 2.2vw, 18px);
+  font-weight: 600;
+  letter-spacing: .7px;
+  line-height: 1.55;
+}
+.invitation-hindi .invitation-elder-name {
+  font-family: inherit;
+  font-size: clamp(18px, 2.8vw, 21px);
+  letter-spacing: .2px;
+}
+.invitation-elder-role {
+  margin-top: 3px;
+  color: var(--champagne);
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.6;
+}
+.invitation-hindi .invitation-elder-role {
+  font-family: inherit;
+  font-size: 13.5px;
+}
+.invitation-couple-name {
+  margin-top: 8px;
+  color: var(--gold-soft);
+  font-family: var(--font-display);
+  font-size: clamp(24px, 4vw, 34px);
+  font-weight: 600;
+  letter-spacing: 2px;
+  line-height: 1.45;
+}
+.invitation-couple-name span { color: var(--gold); }
+.invitation-hindi .invitation-couple-name {
+  margin-top: 5px;
+  font-family: inherit;
+  font-size: clamp(27px, 4.5vw, 35px);
+  letter-spacing: 1px;
+}
+.invitation-conjunction {
+  color: var(--gold);
+  font-family: var(--font-script);
+  font-size: 28px;
+  line-height: 1.25;
+}
+.invitation-hindi .invitation-conjunction {
+  font-family: inherit;
+  font-size: 17px;
+}
+.invitation-request { margin-top: 11px !important; }
+.invitation-date {
+  margin-top: 22px;
+  color: var(--ivory);
+  font-family: var(--font-display);
+  font-size: clamp(19px, 3vw, 24px);
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  line-height: 1.5;
+}
+.invitation-hindi .invitation-date {
+  font-family: inherit;
+  letter-spacing: 1px;
+}
+.invitation-location {
+  color: var(--gold-soft);
+  font-family: var(--font-serif);
+  font-size: clamp(17px, 2.5vw, 20px);
+  line-height: 1.7;
+}
+.invitation-hindi .invitation-location { font-family: inherit; }
+.invitation-closing {
+  max-width: 580px;
+  margin: 20px auto 0;
+  color: var(--champagne);
+  font-family: var(--font-serif);
+  font-size: clamp(16px, 2.4vw, 19px);
+  font-style: italic;
+  line-height: 1.75;
+}
+.invitation-hindi .invitation-closing {
+  font-family: inherit;
+  font-size: clamp(15px, 2.2vw, 17px);
+  font-style: normal;
+  line-height: 1.9;
+}
+.invitation-signature {
+  margin-top: 23px;
+  padding-top: 17px;
+  border-top: 1px solid var(--gold-faint);
+  color: var(--gold-soft);
+  font-family: var(--font-display);
+  font-size: clamp(14px, 2.2vw, 17px);
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  line-height: 1.7;
+}
+.invitation-hindi .invitation-signature {
+  font-family: inherit;
+  font-size: clamp(16px, 2.4vw, 18px);
+  letter-spacing: .4px;
+}
+.invitation-signature span { display: block; }
+.invitation-signature span:first-child {
+  font-family: var(--font-script);
+  font-size: 25px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.invitation-ornament {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 25px auto;
+  color: var(--gold);
+  font-size: 15px;
+}
+.invitation-ornament span {
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--gold-faint));
+}
+.invitation-ornament span:last-child {
+  background: linear-gradient(90deg, var(--gold-faint), transparent);
+}
+
+@media (max-width: 560px) {
+  .invitation-elders { grid-template-columns: 1fr; gap: 15px; }
+  .invitation-elder + .invitation-elder {
+    margin-top: 1px;
+    padding-top: 16px;
+    border-top: 1px solid var(--gold-faint);
+    border-left: 0;
+  }
 }
 
 /* ============ SECTION — Events ============ */

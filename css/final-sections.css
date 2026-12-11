@@ -264,6 +264,9 @@
   margin-top: clamp(24px, 4vw, 36px);
   align-items: start;
 }
+.family-photos.bride-photos {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .family-photos.groom-photos {
   grid-template-columns: 1fr 1fr;
   margin-top: clamp(20px, 3.5vw, 30px);
@@ -294,6 +297,20 @@
   object-position: center;
   border-radius: 5px;
   filter: saturate(1.05) contrast(1.02);
+}
+
+/* Complete, uncropped bride's parents and grandfather portraits */
+.family-frame.parents-frame,
+.family-frame.grandfather-frame {
+  max-width: 320px;
+  margin: 0 auto;
+}
+.family-frame.parents-frame { aspect-ratio: 962 / 1280; }
+.family-frame.grandfather-frame { aspect-ratio: 747 / 1280; }
+.family-frame.parents-frame img,
+.family-frame.grandfather-frame img {
+  object-fit: contain;
+  object-position: center;
 }
 
 /* portrait arch frame (brother's photograph) */
@@ -339,6 +356,7 @@
 
 @media (max-width: 720px) {
   .family-photos,
+  .family-photos.bride-photos,
   .family-photos.groom-photos { grid-template-columns: 1fr; }
   .family-frame.arch { max-width: 320px; margin: 0 auto; }
 }
