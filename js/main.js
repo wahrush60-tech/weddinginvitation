@@ -45,6 +45,8 @@ function renderDynamicContent() {
   bind('data-family-bride-member', cfg.families.bride.memberName);
   bind('data-family-groom-heading', cfg.families.groom.heading);
   bind('data-family-groom-member', cfg.families.groom.memberName);
+  bind('data-grandfather-caption', cfg.families.bride.grandfatherCaption);
+  bind('data-grandfather-role', cfg.families.bride.grandfatherRole);
   bind('data-parents-caption', cfg.families.bride.parentsCaption);
   bind('data-parents-role', cfg.families.bride.parentsRole);
   bind('data-brother-caption', cfg.families.bride.brotherCaption);
@@ -82,7 +84,7 @@ function renderDynamicContent() {
 function renderFamilies(families) {
   if (!families) return;
 
-  /* Bride's family — details list (Father / Mother / Brother) */
+  /* Bride's family — details list (Grandfather / Father / Mother / Brother) */
   const list = $('#bride-family-list');
   if (list && families.bride.details) {
     list.innerHTML = families.bride.details.map(m =>
@@ -90,7 +92,9 @@ function renderFamilies(families) {
     ).join('');
   }
 
-  /* Parents TOGETHER in one photograph, brother separate */
+  /* Grandfather and brother separate; parents TOGETHER in one photograph */
+  setPortrait('bride-grandfather-photo', families.bride.grandfatherPhoto,
+    'Grandfather of the bride — ' + families.bride.grandfatherCaption);
   setPortrait('bride-parents-photo', families.bride.parentsPhoto,
     'Parents of the bride — ' + families.bride.parentsCaption);
   setPortrait('brother-photo', families.bride.brotherPhoto,

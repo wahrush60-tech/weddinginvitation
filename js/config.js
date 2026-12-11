@@ -83,26 +83,27 @@ const WEDDING_CONFIG = {
   },
 
   /* ---------- Families ----------
-     Bride's family: parents appear TOGETHER in ONE photograph,
-     brother has his own separate photograph.
+     Bride's family: grandfather and brother have separate portraits;
+     parents appear TOGETHER in ONE photograph.
      Groom's family: two group photographs; captions stay blank
-     until names are provided.
-     Photo files go into public/images/ with these exact names:
-       bride-parents-together.jpg · brother-hariom-singh.jpg
-       groom-family-group-01.jpg · groom-family-group-02.jpg     */
+     until names are provided. All photos load only from assets/images/. */
   families: {
     bride: {
       heading: "The Bride's Family",
       memberName: "Rimjhim Singh",
       details: [
+        { relation: "Grandfather", name: "Mukhlal Singh" },
         { relation: "Father", name: "Ramhoshil Singh" },
         { relation: "Mother", name: "Maya Devi" },
         { relation: "Brother", name: "Hariom Singh" },
       ],
-      parentsPhoto: "public/images/bride-parents-together.jpg",
+      grandfatherPhoto: "assets/images/bride-Grandfather.jpg",
+      grandfatherCaption: "Mukhlal Singh",
+      grandfatherRole: "Grandfather of the Bride",
+      parentsPhoto: "assets/images/bride-parents-together.jpg",
       parentsCaption: "Ramhoshil Singh & Maya Devi",
       parentsRole: "Father & Mother of the Bride",
-      brotherPhoto: "public/images/brother-hariom-singh.jpg",
+      brotherPhoto: "assets/images/brother-hariom-singh.jpg",
       brotherCaption: "Hariom Singh",
       brotherRole: "Brother of the Bride",
     },
@@ -110,8 +111,8 @@ const WEDDING_CONFIG = {
       heading: "The Groom's Family",
       memberName: "Yesh Vardhan Singh",
       groupPhotos: [
-        { src: "public/images/groom-family-group-01.jpg", caption: "" },
-        { src: "public/images/groom-family-group-02.jpg", caption: "" },
+        { src: "assets/images/groom-family-group-01.jpg", caption: "" },
+        { src: "assets/images/groom-family-group-02.jpg", caption: "" },
       ],
       photoRole: "The Groom's Family",
       namesNote: "[ Family members' names to be added ]",
@@ -139,7 +140,7 @@ const WEDDING_CONFIG = {
      After deploying, replace site.url with your live address so
      the WhatsApp share and copy-link buttons send the real URL. */
   site: {
-    url: "https://your-deployed-site-url.com",
+    url: "https://wedding-invitation-flrf.netlify.app",
     shareText: "You are cordially invited to the wedding of Rimjhim & Yesh Vardhan — 27 April 2027, Deoria, Uttar Pradesh",
   },
 
